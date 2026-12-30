@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kuruba Maniteja — Computer Science graduate and aspiring Java Full Stack Developer. Explore my Java projects, skills and education.">
+<meta name="theme-color" content="#101c2e">
+<title>Kuruba Maniteja | Java Developer Portfolio</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="top">
+  <div class="wrap nav-wrap">
+    <a class="wordmark" href="#top" aria-label="Maniteja home"><span class="mark">KM<span>.</span></span><span class="wordmark-name">Maniteja<br><small>Kuruba</small></span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+    <a class="nav-contact" href="#contact">Get in touch</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status"></span> Open to entry-level opportunities</p>
+    <h1>I'm Maniteja.<br><em>I build with<br>purpose.</em></h1>
+    <p class="role">Aspiring Java Full Stack Developer</p>
+    <p class="intro">A Computer Science graduate interested in building useful software, writing clean Java code and connecting applications to databases.</p>
+    <div class="actions"><a class="button primary" href="#projects">Explore my projects</a><a class="button outline" href="https://www.linkedin.com/in/maniteja-kuruba-5b62522b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+    <p class="location">Bengaluru, India <span></span> SJB Institute of Technology</p>
+  </div>
+  <div class="lab" aria-labelledby="lab-title">
+    <div class="lab-top"><div><p class="mono label">INTERACTIVE DEMO</p><h2 id="lab-title">Follow a request.</h2></div><span class="live-dot" aria-hidden="true"></span></div>
+    <p class="lab-intro">See how a simple student data request flows through a Java backend.</p>
+    <div class="request"><span class="method">GET</span><code>/students/1</code><span class="demo-label">Example</span></div>
+    <div class="pipeline" aria-label="Explore the request stages">
+      <button class="node active" type="button" data-stage="0" aria-pressed="true"><span class="node-id">01</span><span><strong>Client</strong><small>Browser / API tool</small></span><span class="node-light"></span></button>
+      <span class="connector" aria-hidden="true"></span>
+      <button class="node" type="button" data-stage="1" aria-pressed="false"><span class="node-id">02</span><span><strong>Controller</strong><small>REST endpoint</small></span><span class="node-light"></span></button>
+      <span class="connector" aria-hidden="true"></span>
+      <button class="node" type="button" data-stage="2" aria-pressed="false"><span class="node-id">03</span><span><strong>Service</strong><small>Application logic</small></span><span class="node-light"></span></button>
+      <span class="connector" aria-hidden="true"></span>
+      <button class="node" type="button" data-stage="3" aria-pressed="false"><span class="node-id">04</span><span><strong>Repository + DB</strong><small>Read or save data</small></span><span class="node-light"></span></button>
+    </div>
+    <div class="lab-bottom"><div><p id="stage-title">Client sends a request</p><p id="stage-explanation" aria-live="polite">The client asks the backend for a student record with ID 1.</p></div><button type="button" id="next-stage">Next step</button></div>
+    <p class="demo-note">Illustration only · no live student data</p>
+  </div>
+</div>
+</section>
+<div class="tech-strip"><div class="wrap strip-inner"><span>My development stack</span><div>Java <i></i> Spring Boot <i></i> SQL <i></i> HTML & CSS <i></i> JavaScript</div></div></div>
+<section id="projects" class="section wrap">
+  <div class="section-title"><div><p class="eyebrow dark">SELECTED WORK</p><h2>Projects I've built.</h2></div><p>Two current projects from my resume, focused on Java, databases and backend development.</p></div>
+  <!-- PROJECTS: To replace or add a project, edit or duplicate one complete article below. -->
+  <div class="projects">
+    <article class="project">
+      <div class="project-visual hostel" aria-label="Illustration of hostel record management">
+        <div class="visual-caption"><span class="mini-dot"></span> RECORD MANAGEMENT <span>JAVA + DBMS</span></div>
+        <div class="record-window"><div class="record-bar"><span></span><span></span><span></span><strong>Hostel records</strong></div><div class="record-body"><div class="record-side"><span>Students</span><span>Rooms</span><span>Fees</span></div><div class="record-main"><div class="record-heading">Manage records</div><div class="table-line"><i></i><i></i><i></i></div><div class="table-line"><i></i><i></i><i></i></div><div class="table-line"><i></i><i></i><i></i></div><div class="crud"><span>Create</span><span>Read</span><span>Update</span><span>Delete</span></div></div></div></div>
+      </div>
+      <div class="project-body"><div class="project-meta"><span>JAVA PROJECT</span><span>Database</span></div><h3>Hostel Management System</h3><p>An application to manage student, room and fee records using Java and a database.</p><div class="tags"><span>Java</span><span>DBMS</span><span>CRUD</span></div><details><summary>How the project works</summary><p>Users manage records through the application. Java handles the operations and connects to the database to create, read, update or delete information.</p></details></div>
+    </article>
+    <article class="project">
+      <div class="project-visual student" aria-label="Illustration of a Spring Boot backend">
+        <div class="visual-caption"><span class="mini-dot"></span> BACKEND ARCHITECTURE <span>SPRING BOOT</span></div>
+        <div class="api-visual"><div class="api-call"><span>GET</span><code>/students</code></div><div class="api-layers"><div>Controller</div><b></b><div>Service</div><b></b><div>Repository</div></div><div class="api-db"><span class="db-icon"></span> Database <small>Hibernate</small></div></div>
+      </div>
+      <div class="project-body"><div class="project-meta"><span>BACKEND PROJECT</span><span>REST API</span></div><h3>Student Management Backend</h3><p>REST APIs for student records, organised into separate controller, service and repository layers.</p><div class="tags"><span>Spring Boot</span><span>REST APIs</span><span>Hibernate</span></div><details><summary>How the project works</summary><p>The controller receives a request, the service handles the logic, and the repository works with the database. Hibernate helps map Java objects to stored data.</p></details></div>
+    </article>
+  </div>
+</section>
+<section id="skills" class="skills-section">
+<div class="wrap section">
+  <div class="section-title"><div><p class="eyebrow dark">TECHNICAL TOOLKIT</p><h2>What I work with.</h2></div><p>My current skills and the tools I use to learn and build software.</p></div>
+  <div class="skills-list">
+    <article><span class="skill-symbol">{ }</span><div><h3>Programming</h3><p>Java · JavaScript</p></div></article>
+    <article><span class="skill-symbol">&lt;/&gt;</span><div><h3>Frontend</h3><p>HTML · CSS · JavaScript</p></div></article>
+    <article><span class="skill-symbol">API</span><div><h3>Backend</h3><p>Spring Boot · REST APIs · Spring Data JPA · Hibernate</p></div></article>
+    <article><span class="skill-symbol">SQL</span><div><h3>Databases</h3><p>MySQL · PostgreSQL · SQL</p></div></article>
+    <article><span class="skill-symbol">git</span><div><h3>Development tools</h3><p>VS Code · IntelliJ IDEA · Git · GitHub · Postman</p></div></article>
+  </div>
+</div>
+</section>
+<section id="about" class="wrap section about">
+<div><p class="eyebrow dark">ABOUT ME</p><h2>Always learning.<br>Ready to contribute.</h2><p>I'm Kuruba Maniteja, a recent Computer Science graduate. I'm looking to begin my career in software development, improve my technical skills and work on meaningful projects.</p><div class="education"><span class="edu-mark">CSE</span><div><h3>SJB Institute of Technology</h3><p>Computer Science and Engineering · Bengaluru</p><small>2022–2026</small></div></div></div>
+<div class="journey"><h3>Education & experience</h3><article><span>2026</span><div><h4>AI internship</h4><p>Edutainer (PAT Technologies Private Limited) · February–May 2026</p></div></article><article><span>Training</span><div><h4>Advanced Java</h4><p>40-hour training · Ethnotech Academic Solutions Pvt. Ltd.</p></div></article><article><span>Research</span><div><h4>Co-authored research paper</h4><p>“Advancing Crop Production Through Machine Learning in Smart Agriculture”</p></div></article></div>
+</section>
+<section id="contact" class="contact"><div class="wrap contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let's build<br>something useful.</h2><p>I'm open to entry-level Java and software development opportunities.</p></div><div class="contact-actions"><a class="button primary" href="https://www.linkedin.com/in/maniteja-kuruba-5b62522b0/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="button outline" href="https://github.com/KURUBA-MANITEJA" target="_blank" rel="noopener noreferrer">Visit GitHub</a><button class="copy-link" id="copy-link" type="button">Copy LinkedIn profile link</button><p id="copy-status" role="status"></p></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Kuruba Maniteja</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
